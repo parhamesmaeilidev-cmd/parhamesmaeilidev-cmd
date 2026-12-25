@@ -61,13 +61,14 @@ I enjoy turning everyday problems into practical software solutions.
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [Smart Parking Manager](https://parhamesmaeilidev-cmd.github.io/#parking) | A four-floor parking management system with 244 spaces, automatic allocation and billing | Python, SQLite, Tkinter |
-| [SmartQuote](https://parhamesmaeilidev-cmd.github.io/smartquote/) | Interactive service pricing calculator with discounts and printable quotations | HTML, CSS, JavaScript |
-| [DeskKit](https://parhamesmaeilidev-cmd.github.io/#deskkit) | Five desktop tools and games with a non-blocking timer and 16 automated tests | Python, Tkinter |
-| [E-Commerce Database](https://parhamesmaeilidev-cmd.github.io/#shop) | Relational database with seven connected tables and reporting queries | MySQL, SQL |
-| [Connect Four](https://parhamesmaeilidev-cmd.github.io/#game) | Two-player desktop game with animated moves and tested game logic | Python, Pygame |
+| Project | Technologies | Source Code | Preview |
+|---|---|---|---|
+| Smart Parking Manager | Python, SQLite, Tkinter | [Repository](https://github.com/parhamesmaeilidev-cmd/smart-parking-management) | [View Project](https://parhamesmaeilidev-cmd.github.io/#parking) |
+| SmartQuote | HTML, CSS, JavaScript | [Repository](https://github.com/parhamesmaeilidev-cmd/smartquote) | [Live Demo](https://parhamesmaeilidev-cmd.github.io/smartquote/) |
+| E-Commerce Database | MySQL, SQL | [Repository](https://github.com/parhamesmaeilidev-cmd/ecommerce-database-mysql) | [View Project](https://parhamesmaeilidev-cmd.github.io/#shop) |
+| DeskKit | Python, Tkinter | [Repository](https://github.com/parhamesmaeilidev-cmd/deskkit-python) | [View Project](https://parhamesmaeilidev-cmd.github.io/#deskkit) |
+| Connect Four | Python, Pygame | [Repository](https://github.com/parhamesmaeilidev-cmd/connect-four-python) | [View Project](https://parhamesmaeilidev-cmd.github.io/#game) |
+| Personal Portfolio | HTML, CSS, JavaScript | [Repository](https://github.com/parhamesmaeilidev-cmd/parhamesmaeilidev-cmd.github.io) | [Live Website](https://parhamesmaeilidev-cmd.github.io/) |
 
 These are personal projects developed with AI assistance
 as part of my learning and development process.
