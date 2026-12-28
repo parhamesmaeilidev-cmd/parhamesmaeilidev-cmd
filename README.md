@@ -26,7 +26,7 @@ I enjoy turning everyday problems into practical software solutions.
 - 🐍 Primary programming language: Python
 - 💻 Interested in desktop applications and automation
 - 📚 Currently improving my software engineering skills
-- 🌍 Open to remote and freelance opportunities
+- 🌍 Available part-time for remote Python projects
 - 📍 Based in Iran
 
 ---
@@ -61,14 +61,12 @@ I enjoy turning everyday problems into practical software solutions.
 
 ## 🚀 Featured Projects
 
-| Project | Technologies | Source Code | Preview |
+| Project | What it does | Repository | Preview |
 |---|---|---|---|
-| Smart Parking Manager | Python, SQLite, Tkinter | [Repository](https://github.com/parhamesmaeilidev-cmd/smart-parking-management) | [View Project](https://parhamesmaeilidev-cmd.github.io/#parking) |
-| SmartQuote | HTML, CSS, JavaScript | [Repository](https://github.com/parhamesmaeilidev-cmd/smartquote) | [Live Demo](https://parhamesmaeilidev-cmd.github.io/smartquote/) |
-| E-Commerce Database | MySQL, SQL | [Repository](https://github.com/parhamesmaeilidev-cmd/ecommerce-database-mysql) | [View Project](https://parhamesmaeilidev-cmd.github.io/#shop) |
-| DeskKit | Python, Tkinter | [Repository](https://github.com/parhamesmaeilidev-cmd/deskkit-python) | [View Project](https://parhamesmaeilidev-cmd.github.io/#deskkit) |
-| Connect Four | Python, Pygame | [Repository](https://github.com/parhamesmaeilidev-cmd/connect-four-python) | [View Project](https://parhamesmaeilidev-cmd.github.io/#game) |
-| Personal Portfolio | HTML, CSS, JavaScript | [Repository](https://github.com/parhamesmaeilidev-cmd/parhamesmaeilidev-cmd.github.io) | [Live Website](https://parhamesmaeilidev-cmd.github.io/) |
+| SalesPilot | Track orders, invoices and stock in a Python and SQLite desktop app. | [Python sample and tests](https://github.com/parhamesmaeilidev-cmd/salespilot-python-sample) | [View](https://parhamesmaeilidev-cmd.github.io/salespilot/#demo) |
+| DataFlow | Compare supplier spreadsheets by SKU and unit cost. | [Source](https://github.com/parhamesmaeilidev-cmd/dataflow-python) | [View](https://parhamesmaeilidev-cmd.github.io/#dataflow) |
+| SmartQuote | Calculate and print service estimates in the browser. | [Source](https://github.com/parhamesmaeilidev-cmd/smartquote) | [View](https://parhamesmaeilidev-cmd.github.io/smartquote/) |
+| Smart Parking Manager | Allocate spaces and calculate parking fees for a four-floor garage. | [Source](https://github.com/parhamesmaeilidev-cmd/smart-parking-management) | [View](https://parhamesmaeilidev-cmd.github.io/#parking) |
 
 These are personal projects developed with AI assistance
 as part of my learning and development process.
@@ -108,7 +106,7 @@ or a potential collaboration.
 
 **Portfolio:** https://parhamesmaeilidev-cmd.github.io/
 
-**Availability:** Remote | Part-time | Freelance
+Based in Iran (UTC+3:30) · Available 25–30 hours/week · I usually reply within 1 business day.
 
 ---
 
